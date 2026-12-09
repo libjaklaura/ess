@@ -1,0 +1,6 @@
+﻿variable_x,variable_y,n,spearman_rho,p_value
+active_contributors_during,commits_per_jam_day,104,0.7374167850646033,4.39688710453671e-19
+active_contributors_during,commits_per_contributor_per_day,104,0.24739863241555013,0.011342111921345816
+jam_days,active_contributors_during,104,-0.3723446386361227,9.933447816441114e-05
+jam_days,commits_per_jam_day,104,-0.6114555947239444,5.408572694757374e-12
+jam_days,commits_per_contributor_per_day,104,-0.5594881637899014,6.667670206431696e-10
