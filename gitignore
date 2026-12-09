@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+
+# GitHub and repository caches
+github_cache/
+file_detail_cache_v1/
+snapshot_git_cache/
+
+# Temporary files
+.DS_Store
+Thumbs.db
+~$*.xlsx
